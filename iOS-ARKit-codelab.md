@@ -2,7 +2,7 @@ Create a new project “Augmented Reality App”. Name it as you like and everyt
 
 ![First Image](img1.png)
 
-Delete all in art.scnassets folder, download our [assets](This is clickable, download “art.scnassets”), and drag and drop all content to art.scnassets.
+Delete all in art.scnassets folder, download our [assets](https://drive.google.com/file/d/1M3kSYCFClyMKkRLvZy3CTqmO6xOCmi-D/view?usp=sharing), and drag and drop all content to art.scnassets.
 
 ![Second Image](img2.png)
 
