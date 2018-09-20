@@ -62,7 +62,7 @@
     ```
 
 4. Next, create a **sampledata** folder. To do that, right click on the **app** folder in the directory tree and select: New -> Sample Data Directory.
-5. Paste the **models** folder, located in the **downloads** directory, containing the files for converting the object into 3D (**logo.mtl** and **logo.obj**), into the **sampledata** folder.
+5. Paste the **models** folder into the **sampledata** folder. The **models** folder is located in the **downloads** directory, containing the files for converting the object into 3D (**logo.mtl** and **logo.obj**).
     Your directory tree should look like this:
         
     ![alt text](images/directory.png "Directory tree screenshot")
@@ -120,7 +120,7 @@ will be further used in the app. **.sfa** and **.sfb** files are generated autom
      
      </FrameLayout>
     ```
-3. Then, it is important to import all the necessary libraries into the **MainActivity.java** file (located in the 'java' folder, under 'com.example.codelab_android_ar' package):
+3. Then, it is important to import all the necessary libraries into the **MainActivity.java** file (located in the 'java' folder, for example, under 'com.example.codelab_android_ar' package):
 
     ```
     import android.app.Activity;
@@ -156,7 +156,7 @@ will be further used in the app. **.sfa** and **.sfb** files are generated autom
     
     Pay attention to the id attribute. It should be the same as referenced in the "activity_main.xml" file in the "fragment" tag: android:id="@+id/ar_fragment"
 
-5. We will be using one of the many ways in how Sceneform can create a renderable. We already have .sfa and .sfb files, which represent Sceneform binary assets. So, we will build them into ModelRenderable, using builder() function. 
+5. We will be using one of the many ways in how Sceneform can create a renderable (3D model is there). We already have .sfa and .sfb files, which represent Sceneform binary assets. So, we will build them into ModelRenderable, using builder() function. 
 Paste the following code after "arFragment" variable initialization:
     ```
     ModelRenderable.builder()
@@ -167,7 +167,6 @@ Paste the following code after "arFragment" variable initialization:
                             throwable -> {
                                 Toast toast =
                                         Toast.makeText(this, "Unable to load logo renderable", Toast.LENGTH_LONG);
-                                toast.setGravity(Gravity.CENTER, 0, 0);
                                 toast.show();
                                 return null;
                             });
@@ -193,8 +192,8 @@ Paste the following code after "arFragment" variable initialization:
                     });
         }
     ```
-    
-7. Lastly, we need to create a function that will check if the device you are using has the Android version which is supported, as well as, the supported OpenGL version (3.0 or later). 
+ 
+7. This step is optional (if needed). Lastly, we need to create a function that will check if the device you are using has the Android version which is supported, as well as, the supported OpenGL version (3.0 or later). 
     The function will use 2 constant variables. Declare them at the top of the class, along with other variables:
     
     ```
@@ -230,8 +229,8 @@ Paste the following code after "arFragment" variable initialization:
     
     ```
     if (!checkIsSupported(this)) {
-                return;
-            }
+        return;
+    }
     ```
 
 8. You are now ready to run the app. Plug in your device. From the top menu select Run -> Run 'app' and choose the device you want to run it on.
